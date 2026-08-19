@@ -1,0 +1,21 @@
+# Large raw PDF asset files (>100MB)
+*.pdf
+
+# Dataset CSV files
+EN Card Data.csv
+EN_Card_Data.csv
+JP Card Data.csv
+JP_Card_Data.csv
+
+# Python bytecode and environment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+
+# OS metadata
+.DS_Store
+Thumbs.db
